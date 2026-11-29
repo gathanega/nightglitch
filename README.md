@@ -32,7 +32,7 @@ Everything visual is drawn in a single GLSL fragment shader, so it runs smoothly
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/nightglitch.git
+git clone https://github.com/gathanega/nightglitch.git
 cd nightglitch
 
 python -m venv .venv
@@ -119,4 +119,4 @@ nightglitch/
 
 ## License
 
-Choose a license for your repository (for example MIT) and add a `LICENSE` file.
+This project is released under the MIT License. See [`LICENSE`](LICENSE).
